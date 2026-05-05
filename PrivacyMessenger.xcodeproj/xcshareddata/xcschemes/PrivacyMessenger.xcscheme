@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme>
+	<Action name="Build">
+		<Action a="build">
+			<BuildConfiguration buildConfiguration="Release">
+				<Target buildConfiguration="Release">PrivacyMessenger</Target>
+			</BuildConfiguration>
+		</Action>
+	</Action>
+	<LaunchAction name="Launch" target="PrivacyMessenger">
+		<BuildableProduct>
+			<BuildProductCodedID>PrivacyMessenger</BuildProductCodedID>
+		</BuildableProduct>
+	</LaunchAction>
+</Scheme>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Project>
+	<XCBuildConfiguration name="Release" type="project">
+		<BuildSettings>
+			<Base>
+				<IPHONEOS_DEPLOYMENT_TARGET>16.0</IPHONEOS_DEPLOYMENT_TARGET>
+				<PRODUCT_BUNDLE_IDENTIFIER>com.vardchat.privacymessenger</PRODUCT_BUNDLE_IDENTIFIER>
+				<SWIFT_VERSION>5.0</SWIFT_VERSION>
+			</Base>
+		</BuildSettings>
+	</XCBuildConfiguration>
+	<XCBuildConfiguration name="Debug" type="project">
+		<BuildSettings>
+			<Base>
+				<IPHONEOS_DEPLOYMENT_TARGET>16.0</IPHONEOS_DEPLOYMENT_TARGET>
+				<PRODUCT_BUNDLE_IDENTIFIER>com.vardchat.privacymessenger</PRODUCT_BUNDLE_IDENTIFIER>
+				<SWIFT_VERSION>5.0</SWIFT_VERSION>
+			</Base>
+		</BuildSettings>
+	</XCBuildConfiguration>
+	<PBXProject rootObject="A1B2C3D4E5F6G7H8I9J0K1L2" name="PrivacyMessenger">
+		<PBXBuildFile>
+			<FileReference internalID="F1" objectID="F1">PrivacyMessenger/App.swift</FileReference>
+			<BuildPhase internalID="P1" objectID="P1"/>
+		</PBXBuildFile>
+		<PBXBuildFile>
+			<FileReference internalID="F2" objectID="F2">PrivacyMessenger/ContentView.swift</FileReference>
+			<BuildPhase internalID="P1" objectID="P1"/>
+		</PBXBuildFile>
+		<PBXFileReference>
+			<File internalID="F1" objectID="F1">PrivacyMessenger/App.swift</File>
+			<Ancestor internalID="G1" objectID="G1"/>
+		</PBXFileReference>
+		<PBXFileReference>
+			<File internalID="F2" objectID="F2">PrivacyMessenger/ContentView.swift</File>
+			<Ancestor internalID="G1" objectID="G1"/>
+		</PBXFileReference>
+		<PBXFileReference>
+			<File internalID="F3" objectID="F3">Info.plist</File>
+		</PBXFileReference>
+		<PBXGroup>
+			<Name>PrivacyMessenger</Name>
+			<Children>
+				<FileReference internalID="F1" objectID="F1"/>
+				<FileReference internalID="F2" objectID="F2"/>
+			</Children>
+		</PBXGroup>
+		<PBXNativeTarget>
+			<Name>PrivacyMessenger</Name>
+			<ProductType>com.apple.product-type.application</ProductType>
+			<BuildPhases>
+				<PBXSourcesBuildPhase internalID="P1" objectID="P1">
+					<FileReference internalID="F1" objectID="F1"/>
+					<FileReference internalID="F2" objectID="F2"/>
+				</PBXSourcesBuildPhase>
+				<PBXFrameworksBuildPhase internalID="P2" objectID="P2"/>
+				<PBXResourcesBuildPhase internalID="P3" objectID="P3">
+					<FileReference internalID="F3" objectID="F3"/>
+				</PBXResourcesBuildPhase>
+			</BuildPhases>
+			<BuildConfigurationList internalID="C1" objectID="C1"/>
+		</PBXNativeTarget>
+		<XCConfigurationList>
+			<Name>PrivacyMessenger</Name>
+			<Configurations>
+				<XCBuildConfiguration internalID="R1" objectID="R1"/>
+				<XCBuildConfiguration internalID="D1" objectID="D1"/>
+			</Configurations>
+		</XCConfigurationList>
+	</PBXProject>
+</Project>
